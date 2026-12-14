@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Attendify | Attendance Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2>Attendify<span>.</span></h2>
+
+        <div class="nav-links">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#about">About</a>
+        </div>
+
+        <button class="nav-btn" onclick="showAddForm()">
+            + Add Subject
+        </button>
+    </nav>
+
+
+    <section class="hero" id="dashboard">
+
+        <div class="hero-content">
+            <p class="tag">SMART ATTENDANCE MANAGEMENT</p>
+
+            <h1>Never Miss Your<br>
+                <span>75% Attendance Goal.</span>
+            </h1>
+
+            <p class="description">
+                Track your college attendance, manage subjects
+                and stay above the minimum attendance requirement.
+            </p>
+
+            <a href="#subjects" class="main-btn">
+                Explore Dashboard →
+            </a>
+        </div>
+
+    </section>
+
+
+    <section class="dashboard">
+
+        <h2>Overview</h2>
+
+        <div class="stats">
+
+            <div class="card">
+                <p>Total Subjects</p>
+                <h1 id="totalSubjects">0</h1>
+            </div>
+
+            <div class="card">
+                <p>Overall Attendance</p>
+                <h1 id="overallAttendance">0%</h1>
+            </div>
+
+            <div class="card">
+                <p>Total Classes</p>
+                <h1 id="totalClasses">0</h1>
+            </div>
+
+            <div class="card">
+                <p>Attendance Status</p>
+                <h1 id="status">--</h1>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="subjects" id="subjects">
+
+        <div class="section-heading">
+            <div>
+                <h2>My Subjects</h2>
+                <p>Manage your daily attendance</p>
+            </div>
+
+            <button onclick="showAddForm()" class="add-btn">
+                + Add New Subject
+            </button>
+        </div>
+
+        <div id="subjectList" class="subject-grid"></div>
+
+    </section>
+
+
+    <!-- ADD SUBJECT POPUP -->
+
+    <div class="modal" id="subjectModal">
+
+        <div class="modal-content">
+
+            <h2>Add New Subject</h2>
+
+            <input type="text" id="subjectName"
+                placeholder="Enter subject name">
+
+            <button onclick="addSubject()">Add Subject</button>
+
+            <button class="close-btn" onclick="closeForm()">
+                Cancel
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <footer id="about">
+        <h2>Attendify.</h2>
+        <p>Made for smarter college life.</p>
+        <p>© 2026 Attendify. All rights reserved.</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
